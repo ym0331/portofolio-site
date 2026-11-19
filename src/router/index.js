@@ -2,6 +2,7 @@ import { createRouter, createWebHistory } from 'vue-router'
 import HomeView from '../views/HomeView.vue'
 import SiteDetail1 from '../views/SiteDetail1.vue'
 import SiteDetail2 from '../views/SiteDetail2.vue'
+import SiteDetail3 from '../views/SiteDetail3.vue'
 import bannerDetail1 from '../views/bannerDetail1.vue'
 import LogoDetail1 from '../views/LogoDetail1.vue'
 import bannerDetail2 from '../views/bannerDetail2.vue'
@@ -31,6 +32,11 @@ const routes = [
     path: '/Site2',
     name: 'Site2',
     component: SiteDetail2
+  },
+  {
+    path: '/Site3',
+    name: 'Site3',
+    component: SiteDetail3
   },
   {
     path: '/banner1',
