@@ -12,7 +12,7 @@
 
 <script>
 import { defineComponent } from "vue";
-import SkillDetail from "../views/SkillDetail.vue";
+// import SkillDetail from "../views/SkillDetail.vue";
 import WorkDetail from "../views/WorkDetail.vue";
 import AboutView from "../views/AboutView.vue";
 // import ContactArea from "../views/ContactArea.vue";
@@ -22,7 +22,7 @@ export default defineComponent({
   name: "HomeView",
 
   components: {
-    SkillDetail,
+    // SkillDetail,
     WorkDetail,
     AboutView,
     // ContactArea,

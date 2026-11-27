@@ -48,7 +48,7 @@
           </v-col> -->
 
           <v-col cols="12" class="copyright">
-            <small>2022 &copy; MIO YOSHIZAWA. All Rights Reserved.</small>
+            <small>2026 &copy; M Y. All Rights Reserved.</small>
           </v-col>
         </v-row>
       </v-container>

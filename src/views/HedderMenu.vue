@@ -37,7 +37,7 @@ export default {
         { title: "HOME", path: "/" },
         { title: "WORK", path: "/#work" },
         { title: "ABOUT", path: "/#about" },
-        { title: "SKILL", path: "/#skill" },
+        // { title: "SKILL", path: "/#skill" },
         // { title: "CONTACT", path: "#contact" }
       ],
       drawer: false

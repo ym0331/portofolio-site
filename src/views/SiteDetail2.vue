@@ -19,10 +19,10 @@
 
       <h3>URL</h3>
       <p>
-        <a href="https://www.portfolio-ym.site/corporate/"
+        <a href="https://ym20190511.com/corporate2/"
         target="_blank"
         rel="noopener noreferrer"
-          >https://www.portfolio-ym.site/corporate/</a
+          >https://ym20190511.com/corporate2/</a
         >
       </p>
 

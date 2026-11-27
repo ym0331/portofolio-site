@@ -23,10 +23,10 @@
 
       <h3>URL</h3>
       <a
-        href="https://adjustacademy.com/d2206/d220627-050601/"
+        href="https://ym20190511.com/corporate/"
         target="_blank"
         rel="noopener noreferrer"
-        >https://adjustacademy.com/d2206/d220627-050601/</a
+        >https://ym20190511.com/corporate/</a
       >
     </div>
 

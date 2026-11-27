@@ -18,14 +18,14 @@
       <h3>サイト名</h3>
       <p>写真ギャラリーサイト</p>
 
+
       <h3>URL</h3>
       <p>
-        <!-- 公開URLがあればここに記載 -->
-      </p>
-
-      <h3>GitHub</h3>
-      <p>
-        <!-- GitHubのURLがあればここに記載 -->
+        <a href="https://ym20190511.com/portfolio/"
+        target="_blank"
+        rel="noopener noreferrer"
+          >https://ym20190511.com/portfolio/</a
+        >
       </p>
     </div>
 
