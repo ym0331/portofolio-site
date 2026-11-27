@@ -5,7 +5,7 @@
         <v-row class="sitearea">
         <v-col cols="12" sm="6" md="6" lg="6" xl="6">
           <router-link to="/Site3">
-            <img alt="架空企業のポートフォリオサイト" src="./img/work3.jpg" class="worksimg">
+            <img alt="情報まとめサイト" src="./img/work3.jpg" class="worksimg">
             <h4>情報まとめサイト作成・運営(趣味)</h4>
             <span class="skillCategory">WordPress</span>
             <span class="skillCategory">Google Analytics</span>
@@ -14,10 +14,13 @@
         </v-col>
 
         <v-col cols="12" sm="6" md="6" lg="6" xl="6">
-          <router-link to="/Site1">
-            <img alt="架空企業のポートフォリオサイト" src="./img/work1.png" class="worksimg">
-              <h4>コーポレートサイト</h4>
+          <router-link to="/Site4">
+            <img alt="架空企業のポートフォリオサイト" src="./img/work4.jpg" class="worksimg">
+              <h4>AIで作成したギャラリーサイト(自主制作)</h4>
               <span class="skillCategory">HTML/CSS</span>
+              <span class="skillCategory">Wordpress</span>
+              <span class="skillCategory">Claude</span>
+              <span class="skillCategory">ChatGPT</span>
           </router-link>
         </v-col>
     </v-row>

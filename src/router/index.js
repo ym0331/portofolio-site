@@ -8,6 +8,7 @@ import LogoDetail1 from '../views/LogoDetail1.vue'
 import bannerDetail2 from '../views/bannerDetail2.vue'
 import SkillDetail from '../views/SkillDetail.vue'
 import WorkDetail from '../views/WorkDetail.vue'
+import SiteDetail4 from '@/views/SiteDetail4.vue'
 
 const routes = [
   {
@@ -37,6 +38,11 @@ const routes = [
     path: '/Site3',
     name: 'Site3',
     component: SiteDetail3
+  },
+  {
+    path: '/Site4',
+    name: 'Site4',
+    component: SiteDetail4
   },
   {
     path: '/banner1',
